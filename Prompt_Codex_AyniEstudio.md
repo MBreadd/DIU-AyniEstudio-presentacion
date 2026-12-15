@@ -1,5 +1,6 @@
 # Prompt para Codex — presentación interactiva de AyniEstudio
 
+quiero que en la primera diapositiva esten los nombres de todos en orden alfabetico por apelliodos primero
 Trabaja sobre el repositorio actual de AyniEstudio. Antes de editar, revisa su arquitectura, código, estilos y rutas. Lee `AyniEstudio_Entregable4_Diapositivas.pdf`, que será la referencia de contenido y orden. Revisa las capturas de `capturas/` y usa https://ayni-estudio.vercel.app/ como referencia visual. La presentación está destinada a la sustentación grupal del cuarto entregable de Diseño de Interfases de Usuario de la UNMSM.
 
 ## Objetivo
